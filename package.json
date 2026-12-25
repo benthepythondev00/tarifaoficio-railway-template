@@ -1,0 +1,30 @@
+{
+  "name": "tarifaoficio-railway-template",
+  "version": "1.0.0",
+  "description": "One-click Railway microservice and webhook consumer for US home-service trade pricing and bilingual English/Spanish quote drafts powered by the keyless TarifaOficio USA API.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "homepage": "https://tarifa.listingrail.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/tarifaoficio-railway-template.git"
+  },
+  "keywords": [
+    "railway",
+    "railway-template",
+    "tarifaoficio",
+    "home-services",
+    "trade-pricing",
+    "bilingual-quotes",
+    "webhook-consumer",
+    "contractor-estimating",
+    "nodejs"
+  ],
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/server.test.mjs"
+  }
+}

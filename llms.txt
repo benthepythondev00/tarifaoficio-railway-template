@@ -1,0 +1,19 @@
+# TarifaOficio USA Railway Pricing & Bilingual Quote Webhook Service
+
+> One-click Railway starter microservice and webhook consumer for US 50-state home-service pricing and bilingual English/Spanish quote drafts powered by the keyless TarifaOficio USA API.
+
+## Service Endpoints
+- [Health Check](/health): Railway healthcheck returning uptime, cache counters, and configuration status.
+- [Readiness Probe](/ready): Live connectivity check against https://tarifa.listingrail.com/api/v1/trades.
+- [Trades Catalog](/api/trades): Cached list of 10 US home-service trades.
+- [States Catalog](/api/states): Cached list of 50 US states with labor multipliers, sales tax, and 2026 statutory minimum wage floors.
+- [Price Estimate](/api/price): Cached state and metro pricing range (`?state=TX&trade=limpieza-residencial&quantity=3&metro=Austin`).
+- [Multi-State Comparison](/api/compare): Compare one job across multiple US states (`?states=TX,CA,FL&trade=limpieza-residencial&quantity=3`).
+- [Bilingual Quote Draft](/api/quote): POST endpoint generating an English/Spanish quote draft.
+- [Webhook Consumer](/webhooks/quote): POST endpoint with optional HMAC-SHA256 verification and downstream CRM/Slack/Make/n8n forwarding.
+
+## Upstream Product & Documentation
+- [TarifaOficio USA Calculators](https://tarifa.listingrail.com/): 500 Spanish-language US home-service pricing calculators, bilingual PDF quotes, ESIGN contracts, and Zelle/Venmo/Cash App invoices.
+- [TarifaOficio USA MCP Server](https://tarifa.listingrail.com/mcp): Free keyless Model Context Protocol server for AI assistants.
+- [Public REST API — Trades](https://tarifa.listingrail.com/api/v1/trades): Live JSON trade catalog.
+- [Public REST API — States](https://tarifa.listingrail.com/api/v1/states): Live JSON state and metro catalog.

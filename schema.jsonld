@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://tarifa.listingrail.com/#organization",
+      "name": "TarifaOficio USA",
+      "url": "https://tarifa.listingrail.com/",
+      "sameAs": [
+        "https://github.com/benthepythondev00/tarifaoficio-railway-template"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://github.com/benthepythondev00/tarifaoficio-railway-template#app",
+      "name": "TarifaOficio USA Pricing & Bilingual Quote Webhook Service",
+      "description": "One-click Railway microservice and webhook consumer that enriches home-service leads with 50-state US trade pricing and bilingual English/Spanish quote drafts from the keyless TarifaOficio USA API.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Linux, Docker, Railway",
+      "softwareVersion": "1.0.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "url": "https://tarifa.listingrail.com/",
+      "downloadUrl": "https://github.com/benthepythondev00/tarifaoficio-railway-template",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@id": "https://tarifa.listingrail.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/benthepythondev00/tarifaoficio-railway-template#source",
+      "name": "tarifaoficio-railway-template",
+      "codeRepository": "https://github.com/benthepythondev00/tarifaoficio-railway-template",
+      "programmingLanguage": "JavaScript",
+      "runtimePlatform": "Node.js 22",
+      "license": "https://opensource.org/licenses/MIT",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@id": "https://tarifa.listingrail.com/#organization"
+      }
+    }
+  ]
+}
